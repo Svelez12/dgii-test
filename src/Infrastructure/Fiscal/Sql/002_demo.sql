@@ -1,0 +1,20 @@
+CALL fiscal.guardar_contribuyente('98754321012', 'JUAN PEREZ', 'F', 'A', 'CED');
+CALL fiscal.guardar_contribuyente('123456789', 'FARMACIA TU SALUD', 'J', 'I', 'RNC');
+CALL fiscal.guardar_contribuyente('00123456789', 'MARÍA RODRÍGUEZ', 'F', 'A', 'CED');
+CALL fiscal.guardar_contribuyente('131459876', 'GRUPO ANTILLANO', 'J', 'A', 'RNC');
+CALL fiscal.guardar_contribuyente('40215876234', 'CARLOS MÉNDEZ', 'F', 'A', 'CED');
+CALL fiscal.guardar_contribuyente('130567894', 'COMERCIAL DEL ESTE', 'J', 'A', 'RNC');
+CALL fiscal.guardar_contribuyente('00156987432', 'ANA GARCÍA', 'F', 'I', 'CED');
+CALL fiscal.guardar_contribuyente('132004567', 'INVERSIONES DEL CARIBE', 'J', 'A', 'RNC');
+
+CALL fiscal.registrar_comprobante('98754321012', 'E310000000001', DATE '2026-01-01', 200);
+CALL fiscal.registrar_comprobante('98754321012', 'E310000000002', DATE '2026-01-01', 1000);
+CALL fiscal.registrar_comprobante('00123456789', 'E310000000003', DATE '2026-01-01', 4500);
+CALL fiscal.registrar_comprobante('00123456789', 'E310000000004', DATE '2026-01-01', 150);
+CALL fiscal.registrar_comprobante('131459876', 'E310000000005', DATE '2026-01-01', 7200);
+CALL fiscal.registrar_comprobante('40215876234', 'E310000000006', DATE '2026-01-01', 2400);
+CALL fiscal.registrar_comprobante('130567894', 'E310000000007', DATE '2026-01-01', 1280);
+CALL fiscal.registrar_comprobante('132004567', 'E310000000008', DATE '2026-01-01', 550);
+CALL fiscal.registrar_comprobante('132004567', 'E310000000009', DATE '2026-01-01', 1800);
+CALL fiscal.registrar_comprobante('130567894', 'E310000000010', DATE '2026-01-01', 900);
+CALL fiscal.registrar_comprobante('131459876', 'E310000000011', DATE '2026-01-01', 300);
