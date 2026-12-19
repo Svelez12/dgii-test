@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Logs.CommandProcessing" xml:space="preserve">
+    <value>Processing command {Command}</value>
+  </data>
+  <data name="Logs.CommandCompleted" xml:space="preserve">
+    <value>Completed command {Command}</value>
+  </data>
+  <data name="Logs.CommandFailed" xml:space="preserve">
+    <value>Completed command {Command} with error</value>
+  </data>
+  <data name="Logs.QueryProcessing" xml:space="preserve">
+    <value>Processing query {Query}</value>
+  </data>
+  <data name="Logs.QueryCompleted" xml:space="preserve">
+    <value>Completed query {Query}</value>
+  </data>
+  <data name="Logs.QueryFailed" xml:space="preserve">
+    <value>Completed query {Query} with error</value>
+  </data>
+  <data name="Logs.UnhandledException" xml:space="preserve">
+    <value>Unhandled exception occurred</value>
+  </data>
+  <data name="Errors.ServerFailure" xml:space="preserve">
+    <value>Server failure</value>
+  </data>
+  <data name="Errors.Unexpected" xml:space="preserve">
+    <value>An unexpected error occurred</value>
+  </data>
+  <data name="General.Null" xml:space="preserve">
+    <value>Null value was provided</value>
+  </data>
+  <data name="Validation.General" xml:space="preserve">
+    <value>One or more validation errors occurred</value>
+  </data>
+  <data name="Users.NotFound" xml:space="preserve">
+    <value>The user with the Id = '{0}' was not found</value>
+  </data>
+  <data name="Users.Unauthorized" xml:space="preserve">
+    <value>You are not authorized to perform this action.</value>
+  </data>
+  <data name="Users.NotFoundByEmail" xml:space="preserve">
+    <value>The user with the specified email was not found</value>
+  </data>
+  <data name="Users.EmailNotUnique" xml:space="preserve">
+    <value>The provided email is not unique</value>
+  </data>
+  <data name="Users.InvalidRefreshToken" xml:space="preserve">
+    <value>The provided refresh token is invalid or has expired</value>
+  </data>
+  <data name="Fields.LastName" xml:space="preserve">
+    <value>Last name</value>
+  </data>
+  <data name="Fields.Email" xml:space="preserve">
+    <value>Email</value>
+  </data>
+  <data name="Fields.FirstName" xml:space="preserve">
+    <value>First name</value>
+  </data>
+  <data name="Fields.Password" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="Fields.UserId" xml:space="preserve">
+    <value>User ID</value>
+  </data>
+  <data name="Fields.RefreshToken" xml:space="preserve">
+    <value>Refresh token</value>
+  </data>
+</root>
