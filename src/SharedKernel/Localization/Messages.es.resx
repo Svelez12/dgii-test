@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Logs.CommandProcessing" xml:space="preserve">
+    <value>Procesando comando {Command}</value>
+  </data>
+  <data name="Logs.CommandCompleted" xml:space="preserve">
+    <value>Comando {Command} completado</value>
+  </data>
+  <data name="Logs.CommandFailed" xml:space="preserve">
+    <value>Comando {Command} completado con error</value>
+  </data>
+  <data name="Logs.QueryProcessing" xml:space="preserve">
+    <value>Procesando consulta {Query}</value>
+  </data>
+  <data name="Logs.QueryCompleted" xml:space="preserve">
+    <value>Consulta {Query} completada</value>
+  </data>
+  <data name="Logs.QueryFailed" xml:space="preserve">
+    <value>Consulta {Query} completada con error</value>
+  </data>
+  <data name="Logs.UnhandledException" xml:space="preserve">
+    <value>Se produjo una excepción no controlada</value>
+  </data>
+  <data name="Errors.ServerFailure" xml:space="preserve">
+    <value>Error del servidor</value>
+  </data>
+  <data name="Errors.Unexpected" xml:space="preserve">
+    <value>Se produjo un error inesperado</value>
+  </data>
+  <data name="General.Null" xml:space="preserve">
+    <value>Se proporcionó un valor nulo</value>
+  </data>
+  <data name="Validation.General" xml:space="preserve">
+    <value>Se produjeron uno o más errores de validación</value>
+  </data>
+  <data name="Users.NotFound" xml:space="preserve">
+    <value>No se encontró el usuario con el identificador '{0}'</value>
+  </data>
+  <data name="Users.Unauthorized" xml:space="preserve">
+    <value>No tienes autorización para realizar esta acción.</value>
+  </data>
+  <data name="Users.NotFoundByEmail" xml:space="preserve">
+    <value>No se encontró el usuario con el correo electrónico especificado</value>
+  </data>
+  <data name="Users.EmailNotUnique" xml:space="preserve">
+    <value>El correo electrónico proporcionado ya está registrado</value>
+  </data>
+  <data name="Users.InvalidRefreshToken" xml:space="preserve">
+    <value>El token de renovación proporcionado no es válido o ha expirado</value>
+  </data>
+  <data name="TodoItems.AlreadyCompleted" xml:space="preserve">
+    <value>La tarea con el identificador '{0}' ya está completada.</value>
+  </data>
+  <data name="TodoItems.NotFound" xml:space="preserve">
+    <value>No se encontró la tarea con el identificador '{0}'</value>
+  </data>
+  <data name="Fields.TodoItemId" xml:space="preserve">
+    <value>Identificador de tarea</value>
+  </data>
+  <data name="Fields.Priority" xml:space="preserve">
+    <value>Prioridad</value>
+  </data>
+  <data name="Fields.DueDate" xml:space="preserve">
+    <value>Fecha límite</value>
+  </data>
+  <data name="Fields.LastName" xml:space="preserve">
+    <value>Apellido</value>
+  </data>
+  <data name="Fields.Email" xml:space="preserve">
+    <value>Correo electrónico</value>
+  </data>
+  <data name="Fields.FirstName" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="Fields.Password" xml:space="preserve">
+    <value>Contraseña</value>
+  </data>
+  <data name="Fields.UserId" xml:space="preserve">
+    <value>Identificador de usuario</value>
+  </data>
+  <data name="Fields.Description" xml:space="preserve">
+    <value>Descripción</value>
+  </data>
+  <data name="Fields.RefreshToken" xml:space="preserve">
+    <value>Token de renovación</value>
+  </data>
+</root>
