@@ -60,21 +60,6 @@
   <data name="Users.InvalidRefreshToken" xml:space="preserve">
     <value>El token de renovación proporcionado no es válido o ha expirado</value>
   </data>
-  <data name="TodoItems.AlreadyCompleted" xml:space="preserve">
-    <value>La tarea con el identificador '{0}' ya está completada.</value>
-  </data>
-  <data name="TodoItems.NotFound" xml:space="preserve">
-    <value>No se encontró la tarea con el identificador '{0}'</value>
-  </data>
-  <data name="Fields.TodoItemId" xml:space="preserve">
-    <value>Identificador de tarea</value>
-  </data>
-  <data name="Fields.Priority" xml:space="preserve">
-    <value>Prioridad</value>
-  </data>
-  <data name="Fields.DueDate" xml:space="preserve">
-    <value>Fecha límite</value>
-  </data>
   <data name="Fields.LastName" xml:space="preserve">
     <value>Apellido</value>
   </data>
@@ -89,9 +74,6 @@
   </data>
   <data name="Fields.UserId" xml:space="preserve">
     <value>Identificador de usuario</value>
-  </data>
-  <data name="Fields.Description" xml:space="preserve">
-    <value>Descripción</value>
   </data>
   <data name="Fields.RefreshToken" xml:space="preserve">
     <value>Token de renovación</value>

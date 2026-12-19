@@ -139,7 +139,7 @@ flowchart TD
 | Proyecto | Responsabilidad |
 | --- | --- |
 | `src/SharedKernel` | `Entity`, `IDomainEvent`, `Result`, `Error` y contrato del reloj (`IDateTimeProvider`) |
-| `src/Domain` | Modelos fiscales inmutables (`sealed record`) y entidades `User` / `RefreshToken` (`TodoItem` de plantilla) |
+| `src/Domain` | Modelos fiscales inmutables (`sealed record`) y entidades `User` / `RefreshToken` |
 | `src/Application` | Casos de uso CQRS (`IQueryHandler` / `ICommandHandler`), `HybridCache`, `FiscalCacheKeys`, validación y logging |
 | `src/Infrastructure` | `RegistroProcedimientos` (clases parciales), `RegistroEf`, migraciones SQL `001`–`006`, `ApplicationDbContext`, `PasswordHasher`, `TokenProvider` |
 | `src/Web.Api` | Minimal APIs (`IEndpoint`), autenticación JWT + cookies `HttpOnly`, Rate Limiting, cabeceras de seguridad, Swagger y archivos estáticos (`wwwroot`) |
