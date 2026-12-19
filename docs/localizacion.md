@@ -9,7 +9,7 @@ La API admite español (`es`) e inglés (`en`). El idioma predeterminado de las 
 Envía `Accept-Language` en cada solicitud:
 
 ```http
-POST /users/refresh-token HTTP/1.1
+POST /api/auth/refresh HTTP/1.1
 Accept-Language: es
 Content-Type: application/json
 
@@ -39,7 +39,7 @@ En `src/Web.Api/appsettings.json`:
 
 - Logs propios de inicio, finalización y error de comandos y consultas.
 - Log y respuesta genérica del manejador global de excepciones.
-- Descripciones de errores de usuarios, tareas y validación.
+- Descripciones de errores de usuarios y validación.
 - Mensajes de validación de FluentValidation y nombres visibles de campos.
 
 Los códigos de error, tipos, propiedades JSON, nombres de comandos/consultas y códigos HTTP permanecen estables. Esta funcionalidad no corrige la semántica HTTP de errores preexistentes.
@@ -80,4 +80,4 @@ Los validadores usan `WithName` con una función que consulta los recursos duran
 
 ## Verificación
 
-`tests/IntegrationTests/Localization/LocalizationTests.cs` comprueba selección y respaldo de idiomas, preferencias regionales, validaciones, aislamiento entre solicitudes concurrentes, errores estáticos compartidos y campos estructurados de logs. Estas pruebas requieren Docker, como el resto de IntegrationTests.
+Las pruebas de integración existentes requieren Docker para PostgreSQL 17 mediante Testcontainers.
