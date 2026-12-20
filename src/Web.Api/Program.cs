@@ -56,6 +56,18 @@ app.Use(async (context, next) =>
 });
 app.UseExceptionHandler();
 app.MapDefaultEndpoints();
+app.Use(async (context, next) =>
+{
+    if (HttpMethods.IsGet(context.Request.Method) &&
+        context.Request.Path.Equals("/health", StringComparison.OrdinalIgnoreCase) &&
+        context.Request.Headers.Accept.ToString().Contains("text/html", StringComparison.OrdinalIgnoreCase))
+    {
+        context.Response.Redirect("/health-ui", permanent: false);
+        return;
+    }
+
+    await next();
+});
 app.MapHealthChecks("/health", new HealthCheckOptions
 {
     ResponseWriter = UIResponseWriter.WriteHealthCheckUIResponse
