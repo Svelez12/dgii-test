@@ -1,9 +1,11 @@
 using System.Reflection;
 using Application;
-using Web.Api.Extensions;
+using HealthChecks.UI.Client;
 using Infrastructure.Fiscal;
 using Microsoft.AspNetCore.DataProtection;
+using Microsoft.AspNetCore.Diagnostics.HealthChecks;
 using Web.Api;
+using Web.Api.Extensions;
 
 WebApplicationBuilder builder = WebApplication.CreateBuilder(args);
 builder.AddServiceDefaults();
@@ -42,6 +44,10 @@ app.Use(async (context, next) =>
 });
 app.UseExceptionHandler();
 app.MapDefaultEndpoints();
+app.MapHealthChecks("/health", new HealthCheckOptions
+{
+    ResponseWriter = UIResponseWriter.WriteHealthCheckUIResponse
+});
 app.UseDefaultFiles();
 app.UseStaticFiles();
 if (app.Environment.IsDevelopment())
