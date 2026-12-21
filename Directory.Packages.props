@@ -35,8 +35,10 @@
     <PackageVersion Include="AspNetCore.HealthChecks.UI" Version="9.0.0" />
     <PackageVersion Include="AspNetCore.HealthChecks.UI.Client" Version="9.0.0" />
     <PackageVersion Include="AspNetCore.HealthChecks.UI.InMemory.Storage" Version="9.0.0" />
-    <!-- HealthChecks.UI 9.0.0 pulls vulnerable KubernetesClient 15.0.1 (GHSA-w7r3-mgwf-4mqq). -->
-    <PackageVersion Include="KubernetesClient" Version="17.0.14" />
+    <!-- HealthChecks.UI 9.0.0 pulls vulnerable KubernetesClient 15.0.1; Aspire.Hosting.AppHost 17.0.2 requires >= 19.0.2. -->
+    <PackageVersion Include="KubernetesClient" Version="19.0.2" />
+    <!-- HealthChecks.UI 9.0.0 requires IdentityModel 5.2.0 at runtime in HealthCheckReportCollector. -->
+    <PackageVersion Include="IdentityModel" Version="5.2.0" />
     <PackageVersion Include="Microsoft.AspNetCore.OpenApi" Version="10.0.12" />
     <PackageVersion Include="Microsoft.EntityFrameworkCore.Tools" Version="10.0.12" />
     <PackageVersion Include="Microsoft.VisualStudio.Azure.Containers.Tools.Targets" Version="1.23.0" />
