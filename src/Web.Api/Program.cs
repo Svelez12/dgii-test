@@ -25,6 +25,18 @@ builder.Services.AddJwtAuth(builder.Configuration);
 builder.Services.AddRateLimitingInternal(builder.Configuration);
 builder.Services.AddHybridCache();
 
+string healthPort = Environment.GetEnvironmentVariable("PORT") ?? string.Empty;
+string healthEndpoint = !string.IsNullOrWhiteSpace(healthPort)
+    ? $"http://127.0.0.1:{healthPort}/health"
+    : "/health";
+
+builder.Services.AddHealthChecksUI(settings =>
+{
+    settings.SetEvaluationTimeInSeconds(30);
+    settings.MaximumHistoryEntriesPerEndpoint(60);
+    settings.AddHealthCheckEndpoint("DGII API", healthEndpoint);
+}).AddInMemoryStorage();
+
 builder.Services.AddEndpoints(Assembly.GetExecutingAssembly());
 
 WebApplication app = builder.Build();
@@ -44,9 +56,26 @@ app.Use(async (context, next) =>
 });
 app.UseExceptionHandler();
 app.MapDefaultEndpoints();
+app.Use(async (context, next) =>
+{
+    if (HttpMethods.IsGet(context.Request.Method) &&
+        context.Request.Path.Equals("/health", StringComparison.OrdinalIgnoreCase) &&
+        context.Request.Headers.Accept.ToString().Contains("text/html", StringComparison.OrdinalIgnoreCase))
+    {
+        context.Response.Redirect("/health-ui", permanent: false);
+        return;
+    }
+
+    await next();
+});
 app.MapHealthChecks("/health", new HealthCheckOptions
 {
     ResponseWriter = UIResponseWriter.WriteHealthCheckUIResponse
+});
+app.MapHealthChecksUI(options =>
+{
+    options.UIPath = "/health-ui";
+    options.ApiPath = "/health-ui-api";
 });
 app.UseDefaultFiles();
 app.UseStaticFiles();
